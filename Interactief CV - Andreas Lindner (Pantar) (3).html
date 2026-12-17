@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andreas Lindner | Adviseur Leren & Ontwikkelen – CV</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#1B4F72',
+                            light: '#246693',
+                            dark: '#133A54',
+                        },
+                        accent: {
+                            DEFAULT: '#2E86C1',
+                            light: '#549FD0',
+                            soft: '#EBF5FB',
+                        },
+                        surface: {
+                            light: '#F8FAFC',
+                            dark: '#0F172A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle animations and print styles */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.45s ease-out forwards;
+        }
+        .timeline-item {
+            transition: all 0.3s ease;
+        }
+        /* Print-friendly styles for PDF export */
+        @media print {
+            nav, .no-print, #toast, .filter-btn-container {
+                display: none !important;
+            }
+            body {
+                background: white !important;
+                color: #1E293B !important;
+            }
+            .shadow-lg, .shadow-md, .shadow-sm, .shadow-xl {
+                box-shadow: none !important;
+                border: 1px solid #E2E8F0 !important;
+            }
+            section {
+                padding-top: 1.5rem !important;
+                padding-bottom: 1.5rem !important;
+                page-break-inside: avoid;
+            }
+            .tab-content {
+                display: block !important;
+                margin-bottom: 1rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] text-[#1E293B] dark:bg-slate-950 dark:text-slate-100 antialiased transition-colors duration-300 selection:bg-accent/20 selection:text-primary">
+
+    <!-- Navigatiebalk -->
+    <nav class="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800 transition-colors">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo / Naam -->
+                <a href="#top" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-primary text-white flex items-center justify-center font-heading font-bold text-sm shadow-sm group-hover:bg-accent transition-colors">
+                        AL
+                    </div>
+                    <span class="font-heading font-bold text-slate-900 dark:text-white tracking-tight text-base sm:text-lg">
+                        Andreas Lindner
+                    </span>
+                </a>
+
+                <!-- Desktop Links -->
+                <div class="hidden md:flex items-center space-x-1 lg:space-x-2">
+                    <a href="#over-mij" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent-light hover:bg-slate-100 dark:hover:bg-slate-800 transition">Over mij</a>
+                    <a href="#kernkwaliteiten" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent-light hover:bg-slate-100 dark:hover:bg-slate-800 transition">Kernkwaliteiten</a>
+                    <a href="#ervaring" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent-light hover:bg-slate-100 dark:hover:bg-slate-800 transition">Ervaring</a>
+                    <a href="#opleiding" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent-light hover:bg-slate-100 dark:hover:bg-slate-800 transition">Opleiding</a>
+                    <a href="#talen-interesses" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent-light hover:bg-slate-100 dark:hover:bg-slate-800 transition">Talen &amp; Interesses</a>
+                    <a href="#praktijkvoorbeelden" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent-light hover:bg-slate-100 dark:hover:bg-slate-800 transition">Visie voor Pantar</a>
+                    <a href="#contact" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-accent-light hover:bg-slate-100 dark:hover:bg-slate-800 transition">Contact</a>
+                </div>
+
+                <!-- Actieknoppen: Print & Dark Mode -->
+                <div class="flex items-center gap-2">
+                    <button onclick="window.print()" title="Download of print als PDF" class="no-print hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-accent-soft text-primary dark:bg-slate-800 dark:text-accent-light hover:bg-accent/20 transition border border-accent/20">
+                        <i class="fa-solid fa-file-pdf"></i>
+                        <span>Print / PDF</span>
+                    </button>
+                    <button id="theme-toggle" aria-label="Schakel tussen lichte en donkere modus" class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                        <i class="fa-solid fa-moon dark:hidden text-base"></i>
+                        <i class="fa-solid fa-sun hidden dark:inline text-base text-amber-400"></i>
+                    </button>
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" aria-label="Open menu" class="md:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 pb-4 pt-2 space-y-1">
+            <a href="#over-mij" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Over mij</a>
+            <a href="#kernkwaliteiten" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Kernkwaliteiten</a>
+            <a href="#ervaring" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Ervaring</a>
+            <a href="#opleiding" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Opleiding</a>
+            <a href="#talen-interesses" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Talen & Interesses</a>
+            <a href="#praktijkvoorbeelden" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Visie voor Pantar</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+            <button onclick="window.print()" class="w-full mt-2 flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg text-sm font-semibold bg-primary text-white">
+                <i class="fa-solid fa-file-pdf"></i> Download / Print als PDF
+            </button>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header id="top" class="relative overflow-hidden bg-gradient-to-b from-white via-accent-soft/40 to-[#F8FAFC] dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 border-b border-slate-200/60 dark:border-slate-800/80">
+        <!-- Subtle decorative circles -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-accent/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-8 animate-fade-in">
+                    <!-- Target Badge -->
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                        <span class="text-xs font-semibold text-primary dark:text-accent-light tracking-wide uppercase">
+                            Sollicitatie voor: Pantar (Diemen)
+                        </span>
+                    </div>
+
+                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
+                        Andreas Lindner
+                    </h1>
+                    <p class="mt-3 font-heading text-lg sm:text-xl font-semibold text-primary dark:text-accent-light leading-snug">
+                        Adviseur Leren &amp; Ontwikkelen | Leerroutes, Digitale Leeromgevingen (LMS) &amp; Praktijkleren
+                    </p>
+                    <blockquote class="mt-6 pl-4 border-l-4 border-accent text-base sm:text-lg text-slate-600 dark:text-slate-300 italic max-w-2xl leading-relaxed">
+                        “Opleiden en het ontwerpen van leertrajecten — bij voorkeur met grote maatschappelijke waarde — behoort tot de kern van wie ik ben!”
+                    </blockquote>
+
+                    <!-- Meta info -->
+                    <div class="mt-6 flex flex-wrap items-center gap-y-2 gap-x-5 text-sm text-slate-600 dark:text-slate-400">
+                        <span class="inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-accent"></i> Midwoud, Noord-Holland
+                        </span>
+                        <span class="inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-bullseye text-accent"></i> Bedrijf: Pantar (Diemen)
+                        </span>
+                        <span class="inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-clock text-accent"></i> Beschikbaar: 28–32 uur/week
+                        </span>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="mt-8 flex flex-wrap gap-3 sm:gap-4 no-print">
+                        <a href="#ervaring" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary hover:bg-primary-light text-white font-semibold text-sm shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-timeline"></i>
+                            Bekijk mijn ervaring
+                        </a>
+                        <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-primary dark:text-white border border-slate-200 dark:border-slate-700 font-semibold text-sm shadow-sm hover:shadow transition-all">
+                            <i class="fa-solid fa-envelope"></i>
+                            Neem contact op
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right side Monogram / Visual Card -->
+                <div class="lg:col-span-4 hidden lg:flex justify-end">
+                    <div class="w-full max-w-xs bg-white dark:bg-slate-800/80 rounded-3xl p-6 shadow-xl border border-slate-100 dark:border-slate-700/80">
+                        <div class="w-24 h-24 mx-auto rounded-2xl overflow-hidden bg-gradient-to-br from-primary to-accent text-white flex items-center justify-center font-heading text-3xl font-extrabold shadow-lg mb-5 ring-4 ring-white dark:ring-slate-700">
+                            <img src="profielfoto.png" alt="Profielfoto Andreas Lindner" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                            <span style="display: none;" class="w-full h-full items-center justify-center">AL</span>
+                        </div>
+                        <div class="text-center">
+                            <h2 class="font-heading font-bold text-slate-900 dark:text-white text-lg">Profiel in één oogopslag</h2>
+                            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Advieskracht • Didactiek • Uitvoering</p>
+                        </div>
+                        <div class="mt-5 space-y-3 text-sm">
+                            <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60">
+                                <span class="text-slate-600 dark:text-slate-300">Onderwijs &amp; L&amp;D</span>
+                                <span class="font-semibold text-primary dark:text-accent-light">~20 jaar</span>
+                            </div>
+                            <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60">
+                                <span class="text-slate-600 dark:text-slate-300">Praktijkopleider</span>
+                                <span class="font-semibold text-primary dark:text-accent-light">AEVO</span>
+                            </div>
+                            <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60">
+                                <span class="text-slate-600 dark:text-slate-300">Talen</span>
+                                <span class="font-semibold text-primary dark:text-accent-light">NL / EN / DE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 sm:space-y-24 py-14 sm:py-20">
+
+        <!-- 2. Over mij / Profiel Section -->
+        <section id="over-mij" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-accent">Profiel</span>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Over mij</h2>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200/80 dark:border-slate-800">
+                <div class="space-y-4 text-slate-700 dark:text-slate-300 leading-relaxed text-base sm:text-lg max-w-4xl">
+                    <p>
+                        Opleiden en het ontwerpen van leertrajecten met maatschappelijke waarde vormt de kern van mijn beroepsmatige profiel. Met een bedrijfskundige en praktijkgerichte basis in Duitsland (<strong><em>Bedrijfseconoom Horeca</em></strong>, <strong><em>Opleider</em></strong>) en bijna 20 jaar ervaring als docent en ambassadeur ICT en Digitale Leermiddelen in Nederland, verbind ik didactische expertise met daadkrachtige uitvoering.
+                    </p>
+                    <p>
+                        Ervaren in het ontwikkelen van gedifferentieerde leerlijnen, digitale leeromgevingen en het motiveren van uiteenlopende doelgroepen.
+                    </p>
+                </div>
+
+                <!-- Key Highlights Bar (4 Cards) -->
+                <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="p-5 rounded-2xl bg-accent-soft/70 dark:bg-slate-800/80 border border-accent/15 dark:border-slate-700">
+                        <div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <div class="font-heading text-2xl font-extrabold text-primary dark:text-white">>20 jaar</div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Ervaring in opleiden &amp; didactiek</p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-accent-soft/70 dark:bg-slate-800/80 border border-accent/15 dark:border-slate-700">
+                        <div class="w-10 h-10 rounded-xl bg-accent text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div class="font-heading text-2xl font-extrabold text-primary dark:text-white">AEVO</div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Bevoegd praktijkopleider</p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-accent-soft/70 dark:bg-slate-800/80 border border-accent/15 dark:border-slate-700">
+                        <div class="w-10 h-10 rounded-xl bg-primary-light text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div class="font-heading text-2xl font-extrabold text-primary dark:text-white">LMS &amp; Digitaal</div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Ontwikkeling leeromgevingen</p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-accent-soft/70 dark:bg-slate-800/80 border border-accent/15 dark:border-slate-700">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-3">
+                            <i class="fa-solid fa-heart-circle-check"></i>
+                        </div>
+                        <div class="font-heading text-2xl font-extrabold text-primary dark:text-white">Maatschappelijk</div>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Hart voor inclusie &amp; perspectief</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Interactive Vaardigheden & Kwalificaties Grid (Kernkwaliteiten) -->
+        <section id="kernkwaliteiten" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-accent">Expertise</span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Kernkwaliteiten &amp; Vaardigheden</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Skill Card 1 -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800 hover:border-accent/40 transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-accent-soft dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-route"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Leren &amp; Ontwikkelen (L&amp;D)</h3>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Ontwerpen van leertrajecten die aansluiten bij het niveau en de praktijk van iedere medewerker.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Gedifferentieerde leerlijnen</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Behoefteanalyse</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Praktijkleren</span>
+                    </div>
+                    <div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2">
+                        <div class="bg-primary h-2 rounded-full" style="width: 95%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card 2 -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800 hover:border-accent/40 transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-accent-soft dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-display"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Digitaal &amp; LMS</h3>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Bouwen en doorontwikkelen van toegankelijke digitale leeromgevingen en interactieve toetsing.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Inrichten LMS</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Digitale toetsing</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">ICT-coördinatie</span>
+                    </div>
+                    <div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2">
+                        <div class="bg-accent h-2 rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card 3 -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800 hover:border-accent/40 transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-accent-soft dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Leiderschap &amp; Onboarding</h3>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Mensen meenemen in verandering, teams aansturen en nieuwe collega’s effectief inwerken.</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Teamontwikkeling</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Medewerkers inwerken</span>
+                        <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Gezamenlijke visie</span>
+                    </div>
+                    <div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2">
+                        <div class="bg-primary-light h-2 rounded-full" style="width: 88%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card 4 -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800 hover:border-accent/40 transition">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-accent-soft dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-language"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Talen</h3>
+                    </div>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Duidelijke en laagdrempelige communicatie over taal- en cultuurgrenzen heen.</p>
+                    <div class="space-y-2.5 text-sm">
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium text-slate-700 dark:text-slate-200">Duits</span>
+                            <span class="px-2.5 py-0.5 rounded-full text-xs bg-primary/10 text-primary dark:bg-accent/20 dark:text-accent-light font-semibold">Moedertaal</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium text-slate-700 dark:text-slate-200">Nederlands</span>
+                            <span class="px-2.5 py-0.5 rounded-full text-xs bg-primary/10 text-primary dark:bg-accent/20 dark:text-accent-light font-semibold">NT2 ERK C1 - Vloeiend</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium text-slate-700 dark:text-slate-200">Engels</span>
+                            <span class="px-2.5 py-0.5 rounded-full text-xs bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-semibold">ERK B2 - Vakbekwaam</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Interactive Filterable Werkervaring (Timeline) -->
+        <section id="ervaring" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-accent">Loopbaan</span>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Werkervaring</h2>
+                </div>
+                <!-- Filter Buttons -->
+                <div class="filter-btn-container flex flex-wrap gap-2">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-primary text-white shadow-sm transition">
+                        Alles
+                    </button>
+                    <button data-filter="Onderwijs & L&O" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-accent transition">
+                        Onderwijs &amp; L&amp;O
+                    </button>
+                    <button data-filter="Praktijk & Maatschappij" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-accent transition">
+                        Praktijk &amp; Maatschappij
+                    </button>
+                    <button data-filter="Leiderschap" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-accent transition">
+                        Leiderschap
+                    </button>
+                </div>
+            </div>
+
+            <!-- Timeline Entries -->
+            <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 sm:ml-4 space-y-8 pl-6 sm:pl-10">
+                <!-- Entry A -->
+                <article class="timeline-item relative bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800" data-tags="Onderwijs & L&O,Leiderschap">
+                    <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-primary ring-4 ring-[#F8FAFC] dark:ring-slate-950"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Docent Duits &amp; Ambassadeur Digitale Leermiddelen en ICT</h3>
+                            <p class="text-sm font-semibold text-primary dark:text-accent-light">St. Michaël College • Zaandam</p>
+                        </div>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-accent-soft dark:bg-slate-800 text-primary dark:text-accent-light w-fit">
+                            Bijna 20 jaar ervaring
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc pl-5 mb-4">
+                        <li>Ontwerpen en uitvoeren van gedifferentieerde leerlijnen voor uiteenlopende niveaus en leerstijlen.</li>
+                        <li>Implementeren en doorontwikkelen van digitale leeromgevingen (LMS), toetsing en leermaterialen.</li>
+                        <li>Adviseren van collega's en teamleiders over didactische vernieuwing.</li>
+                    </ul>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-primary/10 text-primary dark:bg-accent/20 dark:text-accent-light">Onderwijs &amp; L&amp;O</span>
+                        <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">Leiderschap</span>
+                    </div>
+                </article>
+
+                <!-- Entry B -->
+                <article class="timeline-item relative bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800" data-tags="Onderwijs & L&O,Praktijk & Maatschappij">
+                    <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-accent ring-4 ring-[#F8FAFC] dark:ring-slate-950"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Docent / Trainer Horeca &amp; Arbeidsmarktintegratie</h3>
+                            <p class="text-sm font-semibold text-primary dark:text-accent-light">Grone Institut • Hamburg (Duitsland)</p>
+                        </div>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 w-fit">
+                            Duitsland
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc pl-5 mb-4">
+                        <li>Praktijkgerichte lessen voor deelnemers in verplichte re-integratietrajecten via het <em>Arbeitsamt</em> (het Duitse UWV).</li>
+                        <li>Wist een aanvankelijk weinig gemotiveerde doelgroep via laagdrempelig, praktijkgericht leren snel te activeren en nieuw arbeidsmarktperspectief te bieden.</li>
+                    </ul>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-primary/10 text-primary dark:bg-accent/20 dark:text-accent-light">Onderwijs &amp; L&amp;O</span>
+                        <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300">Praktijk &amp; Maatschappij</span>
+                    </div>
+                </article>
+
+                <!-- Entry C -->
+                <article class="timeline-item relative bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800" data-tags="Praktijk & Maatschappij,Leiderschap">
+                    <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-500 ring-4 ring-[#F8FAFC] dark:ring-slate-950"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Vakman Systeemhoreca &amp; adjunct-bedrijfsleider</h3>
+                            <p class="text-sm font-semibold text-primary dark:text-accent-light">ALEX Brasserie • Hamburg (Duitsland)</p>
+                        </div>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 w-fit">
+                            2000 – 2003
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc pl-5 mb-4">
+                        <li>Verkorte opleiding met eindexamen, zelfstandig diensten leiden.</li>
+                        <li>Inwerken en motiveren van nieuwe medewerkers, personeelsplanning en kostenbeheersing.</li>
+                    </ul>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300">Praktijk &amp; Maatschappij</span>
+                        <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">Leiderschap</span>
+                    </div>
+                </article>
+
+                <!-- Entry D -->
+                <article class="timeline-item relative bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800" data-tags="Praktijk & Maatschappij">
+                    <span class="absolute -left-[33px] sm:-left-[49px] top-7 w-4 h-4 rounded-full bg-emerald-600 ring-4 ring-[#F8FAFC] dark:ring-slate-950"></span>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <h3 class="font-heading font-bold text-lg text-slate-900 dark:text-white">Zivildienst (Maatschappelijke Dienstplicht)</h3>
+                            <p class="text-sm font-semibold text-primary dark:text-accent-light">Integratieve kinderdagverblijf Bärenhöhle • Reinbek (Duitsland)</p>
+                        </div>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 w-fit">
+                            Oktober 1998 – November 1999
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 list-disc pl-5 mb-4">
+                        <li>13 maanden extra begeleiding van 5 kinderen met een lichamelijke en/of verstandelijke beperking.</li>
+                        <li>Vormende ervaring over inclusie en opgroeien met een beperking.</li>
+                    </ul>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300">Praktijk &amp; Maatschappij</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 5. Opleiding & Certificeringen -->
+        <section id="opleiding" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-accent">Kwalificaties</span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Opleiding &amp; Certificeringen</h2>
+            </div>
+
+             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800">
+                    <div class="w-10 h-10 rounded-xl bg-primary/10 dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">Docent Duits 2e graads</h3>
+                    <p class="text-xs font-semibold text-accent mt-0.5">Hogeschool Inholland</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-3">Didactische en pedagogische bevoegdheid met focus op differentiatie en doelgroepgericht leren.</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800">
+                    <div class="w-10 h-10 rounded-xl bg-primary/10 dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                     <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">Leidinggeven aan vaksecties</h3>
+                    <p class="text-xs font-semibold text-accent mt-0.5">CPS, Nederland</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-3">Gericht op teamontwikkeling, veranderprocessen en het meenemen van collega’s in vernieuwing.</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800">
+                    <div class="w-10 h-10 rounded-xl bg-primary/10 dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                   <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">Staatlich geprüfter Betriebswirt</h3>
+                    <p class="text-xs font-semibold text-accent mt-0.5">Hotelfachschule Hamburg</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-3">Bedrijfskundige en managementbasis voor het vertalen van organisatiedoelen naar leerinterventies.</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800">
+                    <div class="w-10 h-10 rounded-xl bg-primary/10 dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">Ausbilderbefugnis / AEVO</h3>
+                    <p class="text-xs font-semibold text-accent mt-0.5">Duitsland</p>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-3">Bevoegd praktijkopleider voor werkplekleren, begeleiding en coaching op de werkvloer.</p>
+                </div>
+
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 shadow-sm border border-slate-200/80 dark:border-slate-800 md:col-span-2 lg:col-span-2 flex flex-col justify-center">
+                    <div class="w-10 h-10 shrink-0 rounded-xl bg-primary/10 dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-utensils"></i>
+                    </div>
+                        <h3 class="font-heading font-bold text-base text-slate-900 dark:text-white">Fachmann für Systemgastronomie</h3>
+                        <p class="text-xs font-semibold text-accent mt-0.5">ALEX Brasserie, Hamburg (verkort traject)</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Officiële beroepskwalificatie in verkorte tijd behaald met een uitstekend getuigschrift op het gebied van leidinggeven, inwerken, planning en bedrijfsvoering.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compacte blokken: Talenkennis & Interesses / Nevenactiviteiten -->
+        <section id="talen-interesses" class="scroll-mt-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Talenkennis -->
+                <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80 dark:border-slate-800">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-11 h-11 rounded-xl bg-accent-soft dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-language"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-accent">Communicatie</span>
+                            <h2 class="font-heading text-xl font-bold text-slate-900 dark:text-white">Talenkennis</h2>
+                        </div>
+                    </div>
+
+                    <div class="space-y-5">
+                        <!-- Duits -->
+                        <div>
+                            <div class="flex justify-between items-baseline mb-1.5">
+                                <span class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Duits</span>
+                                <span class="text-xs font-semibold text-primary dark:text-accent-light">Moedertaal</span>
+                            </div>
+                            <div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2.5 overflow-hidden">
+                                <div class="bg-primary dark:bg-accent h-2.5 rounded-full transition-all duration-700" style="width: 100%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Nederlands -->
+                        <div>
+                            <div class="flex justify-between items-baseline mb-1.5">
+                                <span class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Nederlands</span>
+                                <span class="text-xs font-semibold text-primary dark:text-accent-light">Vloeiend / Uitstekend in spreken &amp; schrijven</span>
+                            </div>
+                            <div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2.5 overflow-hidden">
+                                <div class="bg-accent h-2.5 rounded-full transition-all duration-700" style="width: 95%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Engels -->
+                        <div>
+                            <div class="flex justify-between items-baseline mb-1.5">
+                                <span class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Engels</span>
+                                <span class="text-xs font-semibold text-slate-600 dark:text-slate-300">Goed, incl. ervaring in vakgericht lesgeven</span>
+                            </div>
+                            <div class="w-full bg-slate-100 dark:bg-slate-800 rounded-full h-2.5 overflow-hidden">
+                                <div class="bg-primary-light h-2.5 rounded-full transition-all duration-700" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interesses & Nevenactiviteiten -->
+                <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80 dark:border-slate-800">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-11 h-11 rounded-xl bg-accent-soft dark:bg-slate-800 text-primary dark:text-accent-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-accent">Persoonlijk</span>
+                            <h2 class="font-heading text-xl font-bold text-slate-900 dark:text-white">Interesses &amp; Nevenactiviteiten</h2>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                            <div class="w-10 h-10 shrink-0 rounded-xl bg-primary/10 dark:bg-slate-900 text-primary dark:text-accent-light flex items-center justify-center">
+                                <i class="fa-solid fa-guitar"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-slate-900 dark:text-white text-sm sm:text-base">Muziek schrijven &amp; gitaar spelen in een band</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-0.5">Samenwerken, creativiteit</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                            <div class="w-10 h-10 shrink-0 rounded-xl bg-primary/10 dark:bg-slate-900 text-primary dark:text-accent-light flex items-center justify-center">
+                                <i class="fa-solid fa-table-tennis-paddle-ball"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-slate-900 dark:text-white text-sm sm:text-base">Tennis</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-0.5">Actief, doorzettingsvermogen</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                            <div class="w-10 h-10 shrink-0 rounded-xl bg-primary/10 dark:bg-slate-900 text-primary dark:text-accent-light flex items-center justify-center">
+                                <i class="fa-solid fa-motorcycle"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-slate-900 dark:text-white text-sm sm:text-base">Motorrijden</h3>
+                                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-0.5">Ontspanning, eropuit</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Interactive "Voorbeelden uit de praktijk" (Tabs for Pantar) -->
+        <section id="praktijkvoorbeelden" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-accent">Visie voor Pantar</span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Voorbeelden uit de praktijk: Gedifferentieerd leren</h2>
+                <p class="text-slate-600 dark:text-slate-400 mt-2 max-w-3xl text-sm sm:text-base">
+                    Hoe ik mijn didactische en digitale ervaring concreet vertaal naar laagdrempelig, inclusief leren voor de diverse doelgroepen binnen Pantar:
+                </p>
+            </div>
+
+            <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200/80 dark:border-slate-800 overflow-hidden">
+                <!-- Tab Buttons -->
+                <div class="no-print flex flex-wrap border-b border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/50">
+                    <button class="tab-btn active flex-1 min-w-[200px] px-5 py-4 text-sm font-semibold text-primary dark:text-accent-light border-b-2 border-primary dark:border-accent-light bg-white dark:bg-slate-900 transition" data-tab="tab1">
+                        <i class="fa-solid fa-shield-halved mr-2"></i>1. Veiligheid &amp; Machine-instructie
+                    </button>
+                    <button class="tab-btn flex-1 min-w-[200px] px-5 py-4 text-sm font-semibold text-slate-500 dark:text-slate-400 border-b-2 border-transparent hover:text-primary dark:hover:text-accent-light transition" data-tab="tab2">
+                        <i class="fa-solid fa-stairs mr-2"></i>2. Werknemersvaardigheden &amp; Doorstroom
+                    </button>
+                    <button class="tab-btn flex-1 min-w-[200px] px-5 py-4 text-sm font-semibold text-slate-500 dark:text-slate-400 border-b-2 border-transparent hover:text-primary dark:hover:text-accent-light transition" data-tab="tab3">
+                        <i class="fa-solid fa-comments mr-2"></i>3. Taal &amp; Rekenen in het vak
+                    </button>
+                </div>
+
+                <!-- Tab Content Areas -->
+                <div class="p-6 sm:p-8">
+                    <!-- Tab 1 -->
+                    <div id="tab1" class="tab-content animate-fade-in">
+                        <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white mb-2">Veiligheid &amp; machine-instructie in lagen</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-6">
+                            In plaats van één tekstuele veiligheidstraining wordt dezelfde instructie aangeboden in drie toegankelijke lagen, passend bij ieders leerstijl en leesniveau:
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                                <span class="text-xs font-bold uppercase text-accent">Laag 1 • Visueel</span>
+                                <h4 class="font-heading font-bold text-slate-900 dark:text-white mt-1 mb-2">QR-code video’s</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Korte instructievideo's (max. 60 sec.) direct op de machine of werkplek te scannen via tablet of telefoon.</p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                                <span class="text-xs font-bold uppercase text-accent">Laag 2 • Praktisch</span>
+                                <h4 class="font-heading font-bold text-slate-900 dark:text-white mt-1 mb-2">Pictogramkaarten</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Gelamineerde stappenkaarten zonder lange teksten, gecombineerd met een korte praktijkcheck door de werkbegeleider.</p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                                <span class="text-xs font-bold uppercase text-accent">Laag 3 • Zelfstandig</span>
+                                <h4 class="font-heading font-bold text-slate-900 dark:text-white mt-1 mb-2">Micro-learnings in LMS</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Interactieve scenario-oefeningen (“Wat doe je als...?”) met gesproken ondersteuning voor medewerkers die richting detachering groeien.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2 -->
+                    <div id="tab2" class="tab-content hidden animate-fade-in">
+                        <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white mb-2">Werknemersvaardigheden &amp; doorstroom in 3 fasen</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-6">
+                            Een modulaire leerlijn waarin medewerkers stap voor stap en in eigen tempo kunnen groeien richting meer zelfstandigheid:
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                                <div class="w-8 h-8 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center mb-3">1</div>
+                                <h4 class="font-heading font-bold text-slate-900 dark:text-white mb-2">Basis &amp; Stabiliteit</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Gericht op dagritme, hulp durven vragen en omgaan met prikkels op een beschutte werkplek, ondersteund met laagdrempelige praatkaarten.</p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                                <div class="w-8 h-8 rounded-full bg-accent text-white text-xs font-bold flex items-center justify-center mb-3">2</div>
+                                <h4 class="font-heading font-bold text-slate-900 dark:text-white mb-2">Groei &amp; Zelfstandigheid</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Korte praktijkworkshops in kleine groepen rondom samenwerken en feedback ontvangen, aangevuld met digitale oefeningen.</p>
+                            </div>
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/60 dark:border-slate-700">
+                                <div class="w-8 h-8 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center mb-3">3</div>
+                                <h4 class="font-heading font-bold text-slate-900 dark:text-white mb-2">Detachering</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-300">Voorbereiding op de reguliere arbeidsmarkt met modules over communicatie bij externe werkgevers, gekoppeld aan 1-op-1 coaching.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 3 -->
+                    <div id="tab3" class="tab-content hidden animate-fade-in">
+                        <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white mb-2">Taal &amp; rekenen geïntegreerd in het vak</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base mb-4">
+                            <strong>Geïnspireerd op mijn ervaring bij het Grone Institut in Hamburg:</strong> losse taal- of rekenlessen roepen bij volwassenen vaak weerstand op door eerdere negatieve schoolervaringen. Door basisvaardigheden direct in de dagelijkse werkpraktijk te integreren, zien medewerkers meteen het nut ervan.
+                        </p>
+                        <div class="p-5 rounded-2xl bg-accent-soft/60 dark:bg-slate-800/80 border border-accent/20 flex flex-col sm:flex-row gap-4 items-start">
+                            <div class="w-12 h-12 shrink-0 rounded-xl bg-primary text-white flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <div class="text-sm text-slate-700 dark:text-slate-200 space-y-2">
+                                <p><strong>Praktijkvoorbeeld (Schoonmaak / Hospitality):</strong> Een visuele oefenomgeving met foto’s en audio van de eigen werkplek waarin medewerkers oefenen met:</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li>Het aflezen van mengverhoudingen (praktisch rekenen).</li>
+                                    <li>Het begrijpen van etiketten en veiligheidssymbolen (functioneel lezen).</li>
+                                    <li>Het kort en vriendelijk te woord staan van een collega of opdrachtgever (spreken).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Contact / Footer Section -->
+        <section id="contact" class="scroll-mt-24">
+            <div class="bg-gradient-to-br from-primary to-primary-dark text-white rounded-3xl p-8 sm:p-12 shadow-xl relative overflow-hidden">
+                <div class="absolute -bottom-16 -right-16 w-72 h-72 rounded-full bg-accent/20 blur-2xl pointer-events-none"></div>
+                <div class="relative max-w-3xl">
+                    <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-semibold tracking-wider uppercase mb-4">Kennismaking</span>
+                    <h2 class="font-heading text-2xl sm:text-4xl font-bold leading-tight">
+                        Samen bouwen aan leren met maatschappelijke waarde?
+                    </h2>
+                    <p class="mt-4 text-slate-200 text-base sm:text-lg leading-relaxed">
+                        Ik ben erg benieuwd naar de verdere invulling van de rol van Adviseur Leren &amp; Ontwikkelen en kijk ernaar uit om kennis te maken met Pantar. Graag verken ik in een persoonlijk gesprek of en in hoeverre mijn ervaring en persoonlijkheid aansluiten bij wat jullie zoeken.
+                    </p>
+
+                    <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <!-- Email Copy Card -->
+                        <button onclick="copyToClipboard('[E-mailadres]', 'E-mailadres gekopieerd!')" class="text-left p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 transition group">
+                            <div class="flex items-center justify-between mb-1">
+                                <i class="fa-solid fa-envelope text-accent-light"></i>
+                                <i class="fa-regular fa-copy text-xs opacity-60 group-hover:opacity-100"></i>
+                            </div>
+                            <div class="text-xs text-slate-300">E-mail (klik om te kopiëren)</div>
+                            <div class="text-sm font-semibold truncate mt-0.5">a.lindner78@gmail.com</div>
+                        </button>
+
+                        <!-- Phone Copy Card -->
+                        <button onclick="copyToClipboard('[Telefoonnummer]', 'Telefoonnummer gekopieerd!')" class="text-left p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 transition group">
+                            <div class="flex items-center justify-between mb-1">
+                                <i class="fa-solid fa-phone text-accent-light"></i>
+                                <i class="fa-regular fa-copy text-xs opacity-60 group-hover:opacity-100"></i>
+                            </div>
+                            <div class="text-xs text-slate-300">Telefoon (klik om te kopiëren)</div>
+                            <div class="text-sm font-semibold truncate mt-0.5">06 - 30 45 03 41</div>
+                        </button>
+
+                        <!-- LinkedIn Link Card -->
+                        <a href="https://www.linkedin.com/in/andreaslindner78/" target="_blank" rel="noopener noreferrer" class="text-left p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 transition group block">
+                            <div class="flex items-center justify-between mb-1">
+                                <i class="fa-brands fa-linkedin text-accent-light text-lg"></i>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60 group-hover:opacity-100"></i>
+                            </div>
+                            <div class="text-xs text-slate-300">LinkedIn Profiel</div>
+                            <div class="text-sm font-semibold truncate mt-0.5">Bekijk profiel</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 py-8 text-center text-xs text-slate-500 dark:text-slate-400">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <p>© 2026 — Midwoud, Noord-Holland</p>
+            <p>Interactief CV<strong class="text-primary dark:text-accent-light">Andreas Lindner</strong></p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification for Copy Feedback -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-5 py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-2xl text-sm font-medium transition-all">
+        <i class="fa-solid fa-circle-check text-emerald-400 dark:text-emerald-600"></i>
+        <span id="toast-message">Gekopieerd!</span>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // 1. Dark Mode Toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlEl = document.documentElement;
+
+        if (localStorage.getItem('theme') === 'dark') {
+            htmlEl.classList.add('dark');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            htmlEl.classList.toggle('dark');
+            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+        });
+
+        // 2. Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 3. Interactive Filterable Werkervaring Timeline
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const timelineItems = document.querySelectorAll('.timeline-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.getAttribute('data-filter');
+
+                // Update active button styles
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-white', 'dark:bg-slate-800', 'text-slate-600', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-700');
+                });
+                btn.classList.remove('bg-white', 'dark:bg-slate-800', 'text-slate-600', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-700');
+                btn.classList.add('bg-primary', 'text-white', 'shadow-sm');
+
+                // Filter timeline items
+                timelineItems.forEach(item => {
+                    const tags = item.getAttribute('data-tags').split(',');
+                    if (filter === 'all' || tags.includes(filter)) {
+                        item.classList.remove('hidden');
+                        item.classList.add('animate-fade-in');
+                    } else {
+                        item.classList.add('hidden');
+                        item.classList.remove('animate-fade-in');
+                    }
+                });
+            });
+        });
+
+        // 4. Interactive Tabs ("Voorbeelden uit de praktijk")
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const targetId = btn.getAttribute('data-tab');
+
+                tabBtns.forEach(b => {
+                    b.classList.remove('text-primary', 'dark:text-accent-light', 'border-primary', 'dark:border-accent-light', 'bg-white', 'dark:bg-slate-900');
+                    b.classList.add('text-slate-500', 'dark:text-slate-400', 'border-transparent');
+                });
+                btn.classList.remove('text-slate-500', 'dark:text-slate-400', 'border-transparent');
+                btn.classList.add('text-primary', 'dark:text-accent-light', 'border-primary', 'dark:border-accent-light', 'bg-white', 'dark:bg-slate-900');
+
+                tabContents.forEach(content => {
+                    if (content.id === targetId) {
+                        content.classList.remove('hidden');
+                    } else {
+                        content.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // 5. Copy to Clipboard with Toast Feedback
+        function copyToClipboard(text, message) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(message);
+            } catch (err) {
+                showToast('Kon niet automatisch kopiëren.');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 2600);
+        }
+    </script>
+</body>
+</html>
